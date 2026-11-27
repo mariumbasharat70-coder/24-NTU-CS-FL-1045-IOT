@@ -1,7 +1,7 @@
 #include <WiFi.h>
 
-const char* ssid = "eduroam";
-const char* password = "vh43fgAF";
+const char* ssid = "Iphone 13";
+const char* password = "26122777";
 
 void setup() {
 
